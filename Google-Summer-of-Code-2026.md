@@ -210,7 +210,7 @@ In order to ensure a well-rounded engineering experience, GSoC contributors will
 - Receive code reviews for all code they write for their project
 - Develop user-focused, responsive and internationalized UIs.
 - Write automated tests for their projects
-- Meet regularly with other contributors on their Oppia development team (LaCE, Contributor Dashboard, Dev Workflow, Android)
+- Meet regularly with other contributors on their Oppia development team (LEAP, CORE, Dev Workflow, Android)
 - Meet 1:1 with their mentors regularly to get developmental feedback
 - Give presentations and demos of their projects
 - Get personalized feedback on their project from the product team or a technical lead

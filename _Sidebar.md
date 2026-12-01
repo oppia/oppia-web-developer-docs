@@ -22,7 +22,7 @@
       * [[Set up your development tools|Tips-for-common-IDEs]]
     * [[How to access Oppia webpages|How-to-access-Oppia-webpages]]
     * Team onboarding guides
-      * [[Contributor Dashboard Team|Contributor-dashboard]]
+      * [[CORE Team|Contributor-dashboard]]
     * [[Learning resources for developers|Learning-Resources]]
   * [[How the codebase is organized|Overview-of-the-Oppia-codebase]]
   * Making your first PR
@@ -78,7 +78,7 @@
       * [[How to write design docs|Writing-design-docs]]
       * 👣 [[Tutorial - Learn How to Write a TDD|Tutorial-Learn-how-to-write-a-TDD]]
   * Team-Specific Guides
-    * LaCE/CD:
+    * LEAP/CORE:
       * 👣 [[Tutorial - Learn how to make a simple UI change|Tutorial-Learn-How-to-Make-a-Simple-UI-Change]]
       * 👣 [[Tutorial - Learn How to Implement UI Improvements|Tutorial-Learn-how-to-Implement-UI-Improvements]]
       * 👣 [[Tutorial - Learn to implement a new full stack feature|Tutorial-Learn-to-implement-a-new-full-stack-feature]]
