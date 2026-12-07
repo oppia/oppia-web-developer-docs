@@ -8,11 +8,11 @@ Please see the rota below for the expected release dates. We expect QA testing t
   * Chris (**@U8NWXD**)
 
 * Release coordinators:
-  * Hardik (**@HardikGoyal2003**)
   * Hasitha (**@chris7716**)
+  * Kartik (**@KartikSuryavanshi**)
   * Mohit (**@mon4our**)
+  * Mosin (**@mosin74**)
   * Nikhil (**@Nik-09**)
-  * Sambhav (**@masterboy376**)
 
 * QA coordinators:
   * Kanupriya (**@kanupriyagupta**)
@@ -23,21 +23,21 @@ Please see the rota below for the expected release dates. We expect QA testing t
 
 **Note:** If you can't make it to a shift mentioned in the below rota, please make sure to swap with someone else in advance!
 
-| Month     | Release cut date | Release coordinator           | QA coordinator                  | Backup Server Admin           |
-|-----------|------------------|-------------------------------|---------------------------------|-------------------------------|
-| October   | 1 October        | Mohit (**@mon4our**)          |                                 | Sambhav (**@masterboy376**)   |
-| November  | Skipped          | Sambhav (**@masterboy376**)   | Kanupriya (**@kanupriyagupta**) | Hasitha (**@chris7716**)      |
-| December  | 29 November      | Hasitha (**@chris7716**)      | Shalini (**@shalini25dutta**)   | Hardik (**@HardikGoyal2003**) |
-| January   | 7 January        | Hardik (**@HardikGoyal2003**) | Hanna (**@HannaQATester**)      | Mohit (**@mon4our**)          |
-| February  | 4 February       | Mohit (**@mon4our**)          | Kanupriya (**@kanupriyagupta**) | Nikhil (**@Nik-09**)          |
-| March     | 4 March          | Nikhil (**@Nik-09**)          | Shalini (**@shalini25dutta**)   | Sambhav (**@masterboy376**)   |
-| April     | 1 April          | Sambhav (**@masterboy376**)   | Hanna (**@HannaQATester**)      | Hardik (**@HardikGoyal2003**) |
-| May       | 6 May            | Hardik (**@HardikGoyal2003**) | Kanupriya (**@kanupriyagupta**) | Hasitha (**@chris7716**)      |
-| June      | 3 June           | Hasitha (**@chris7716**)      | Shalini (**@shalini25dutta**)   | Mohit (**@mon4our**)          |
-| July      | 1 July           | Mohit (**@mon4our**)          | Hanna (**@HannaQATester**)      | Nikhil (**@Nik-09**)          |
-| August    | 5 August         | Nikhil (**@Nik-09**)          | Kanupriya (**@kanupriyagupta**) | Sambhav (**@masterboy376**)   |
-| September | 2 September      | Sambhav (**@masterboy376**)   | Shalini (**@shalini25dutta**)   | Hardik (**@HardikGoyal2003**) |
-| October   | 1 October        | Hardik (**@HardikGoyal2003**) | Hanna (**@HannaQATester**)      | Mohit (**@mon4our**)          |
+| Month          | Release cut date | Release coordinator             | QA coordinator                  | Backup Server Admin             |
+|----------------|------------------|---------------------------------|---------------------------------|---------------------------------|
+| December 2026  | 2 December       | Kartik (**@KartikSuryavanshi**) | Shalini (**@shalini25dutta**)   | Hasitha (**@chris7716**)        |
+| January 2027   | 6 January        | Hasitha (**@chris7716**)        | Hanna (**@HannaQATester**)      | Mohit (**@mon4our**)            |
+| February 2027  | 3 February       | Mohit (**@mon4our**)            | Kanupriya (**@kanupriyagupta**) | Mosin (**@mosin74**)            |
+| March 2027     | 3 March          | Mosin (**@mosin74**)            | Shalini (**@shalini25dutta**)   | Nikhil (**@Nik-09**)            |
+| April 2027     | 7 April          | Nikhil (**@Nik-09**)            | Hanna (**@HannaQATester**)      | Kartik (**@KartikSuryavanshi**) |
+| May 2027       | 5 May            | Kartik (**@KartikSuryavanshi**) | Kanupriya (**@kanupriyagupta**) | Hasitha (**@chris7716**)        |
+| June 2027      | 2 June           | Hasitha (**@chris7716**)        | Shalini (**@shalini25dutta**)   | Mohit (**@mon4our**)            |
+| July 2027      | 7 July           | Mohit (**@mon4our**)            | Hanna (**@HannaQATester**)      | Mosin (**@mosin74**)            |
+| August 2027    | 4 August         | Mosin (**@mosin74**)            | Kanupriya (**@kanupriyagupta**) | Nikhil (**@Nik-09**)            |
+| September 2027 | 1 September      | Nikhil (**@Nik-09**)            | Shalini (**@shalini25dutta**)   | Kartik (**@KartikSuryavanshi**) |
+| October 2027   | 6 October        | Kartik (**@KartikSuryavanshi**) | Hanna (**@HannaQATester**)      | Hasitha (**@chris7716**)        |
+| November 2027  | 3 November       | Hasitha (**@chris7716**)        | Kanupriya (**@kanupriyagupta**) | Mohit (**@mon4our**)            |
+| December 2027  | 1 December       | Mohit (**@mon4our**)            | Shalini (**@shalini25dutta**)   | Mosin (**@mosin74**)            |
 
 ## Responsibilities of the release coordinator
 - Communicate clearly during the release process, especially in the group chat to share updates as the release steps are completed, and keeping the team apprised of any delays.
