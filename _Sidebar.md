@@ -3,11 +3,7 @@
   * [Code of Conduct](https://github.com/oppia/oppia/blob/develop/.github/CODE_OF_CONDUCT.md)
   * **[[Get involved!|Home]]**
     * [Coders](https://github.com/oppia/oppia/wiki/Contributing-code-to-Oppia#setting-things-up)
-    * [[Instructional designers|Teaching-with-Oppia]]
-      * [[Create a Lesson!|Lesson-Creation-Guide]]
-    * [[UX researchers|Conducting-research-with-students]]
-    * [[Voice artists | Instructions-for-voice-artists]]
-    * [[Designers and artists|Contributing-to-Oppia's-design]]
+    * [[Other ways to get involved|Other-ways-to-get-involved]]
   * [[How to report a bug|How-to-file-a-bug-report]]
   * **[[Google Summer of Code 2026|Google-Summer-of-Code-2026]]**
   * **[[Hacktoberfest 2025|Hacktoberfest-2025]]**
