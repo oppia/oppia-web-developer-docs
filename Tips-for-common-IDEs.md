@@ -57,7 +57,7 @@ Tips:
 
   * JavaScript and TypeScript support are built-in to Code, but you can add the `dbaeumer.vscode-eslint` extension to add ESLint support. Then whenever there is a lint error in your code, you'll see a red squiggly line. If you hover over that line, you'll see a pop-up describing the problem:
 
-    ![ESLint error in Code](images.commonEditors/vscodeEslint.png)
+    ![ESLint error in Code](images/commonEditors/vscodeEslint.png)
 
 * You can right-click on code elements (e.g. functions or variables) to find where they are defined and used.
 
