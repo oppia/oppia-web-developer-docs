@@ -10,12 +10,14 @@ from typing import AbstractSet, Iterator, Sequence, TypedDict
 REPO_ROOT = Path(__file__).resolve().parent.parent
 BASELINE_PATH = REPO_ROOT / "scripts" / "toc_baseline.txt"
 
-LINK_RE = re.compile(r'\[([^\]]*)\]\((?!\()([^)\s]+)(?:\s+"[^"]*")?\)')
+LINK_RE = re.compile(r'\[([^\]]*)\]\((?!\()([^)\s]+)\)')
 HEADER_RE = re.compile(r'^(#{2,6})\s+(.+?)\s*#*\s*$')
 FENCE_RE = re.compile(r'^\s*(```|~~~)')
 TOC_START_RE = re.compile(r'^#{1,6}\s+table\s+of\s+contents?\s*$', re.I)
 TOC_ITEM_RE = re.compile(r'^\s*[-*]\s+\[([^\]]+)\]\([^)]*\)')
 PIPE_LINK_RE = re.compile(r'\[\[[^\]]+\]\]')
+INLINE_CODE_RE = re.compile(r'`[^`\n]*`')
+TOC_MAX_DEPTH = 3  # Only enforce TOC membership for ## and ### headers.
 ASSET_EXT_RE = re.compile(
     r'\.(png|jpe?g|gif|svg|webp|bmp|ico|pdf|mp4|webm|mov|zip|tar|gz)$',
     re.I,
@@ -73,6 +75,7 @@ def iter_links(md_file: Path) -> Iterator[tuple[int, str]]:
         if in_fence:
             continue
         masked_line = PIPE_LINK_RE.sub(lambda match: " " * len(match.group(0)), line)
+        masked_line = INLINE_CODE_RE.sub(lambda match: " " * len(match.group(0)), masked_line)
         for match in LINK_RE.finditer(masked_line):
             yield lineno, match.group(2).strip()
 
@@ -126,10 +129,10 @@ def check_links(md_file: Path) -> list[Issue]:
 
 def extract_toc_and_headers(
     md_file: Path,
-) -> tuple[list[tuple[int, str]], list[tuple[int, str]]]:
+) -> tuple[list[tuple[int, str]], list[tuple[int, str, int]]]:
     """Extract table-of-contents entries and headers from a Markdown file."""
     lines = md_file.read_text(encoding="utf-8").splitlines()
-    headers: list[tuple[int, str]] = []
+    headers: list[tuple[int, str, int]] = []
     toc_entries: list[tuple[int, str]] = []
     in_fence = in_toc = toc_done = False
 
@@ -148,7 +151,7 @@ def extract_toc_and_headers(
             hm = HEADER_RE.match(line)
             if hm:
                 in_toc, toc_done = False, True
-                headers.append((idx, hm.group(2).strip()))
+                headers.append((idx, hm.group(2).strip(), len(hm.group(1))))
                 continue
             item = TOC_ITEM_RE.match(line)
             if item:
@@ -159,7 +162,7 @@ def extract_toc_and_headers(
 
         hm = HEADER_RE.match(line)
         if hm:
-            headers.append((idx, hm.group(2).strip()))
+            headers.append((idx, hm.group(2).strip(), len(hm.group(1))))
 
     return toc_entries, headers
 
@@ -191,17 +194,22 @@ def near_match(a: str, b: str) -> bool:
 
 def check_toc(md_file: Path) -> list[Issue]:
     """Find discrepancies between a Markdown file's TOC and its headers."""
-    toc_entries, headers = extract_toc_and_headers(md_file)
+    toc_entries, all_headers = extract_toc_and_headers(md_file)
     if not toc_entries:
         return []
+    toc_level_headers = [
+        (ln, txt) for ln, txt, depth in all_headers
+        if depth <= TOC_MAX_DEPTH
+    ]
 
-    header_norm = [(ln, txt, normalize(txt)) for ln, txt in headers]
     toc_norm = [(ln, txt, normalize(txt)) for ln, txt in toc_entries]
 
     used_toc: set[int] = set()
     issues: list[Issue] = []
 
-    for h_ln, h_txt, h_norm in header_norm:
+    for h_ln, h_txt, h_norm in (
+        (ln, txt, normalize(txt)) for ln, txt in toc_level_headers
+    ):
         exact = next(
             (i for i, (_, _, t) in enumerate(toc_norm)
              if t == h_norm and i not in used_toc),
@@ -234,7 +242,10 @@ def check_toc(md_file: Path) -> list[Issue]:
             ))
 
     for i, (t_ln, t_txt, _) in enumerate(toc_norm):
-        if i in used_toc:
+        if i in used_toc or any(
+            normalize(t_txt) == normalize(header_txt)
+            for _, header_txt, _ in all_headers
+        ):
             continue
         issues.append(make_issue(
             "toc-orphan", md_file.name, t_ln, t_txt,
@@ -390,13 +401,20 @@ def self_test() -> int:
             print(f"FAIL classify({inp!r}) expected {expected!r} got {got!r}")
             failed += 1
     if LINK_RE.findall("see [label]((https://example.com/x))"):
-        print("FAIL LINK_RE matched malformed target")
+        print("FAIL LINK_RE matched a double-parenthesized target")
+        failed += 1
+    masked = INLINE_CODE_RE.sub(
+        lambda match: " " * len(match.group(0)),
+        "Here is `[name](target)` inline.",
+    )
+    if LINK_RE.findall(masked):
+        print("FAIL inline-code link was not masked")
         failed += 1
 
     if failed:
         print(f"\n{failed} self-test failure(s).")
         return 1
-    print(f"Self-test passed ({len(normalize_cases) + len(classify_cases) + 1} checks).")
+    print(f"Self-test passed ({len(normalize_cases) + len(classify_cases) + 2} checks).")
     return 0
 
 

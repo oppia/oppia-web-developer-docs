@@ -2,26 +2,14 @@
 # Regenerate with: python scripts/check_docs.py --update-baseline
 # CI fails only on issues NOT listed here.
 
-Apache-Beam-Jobs.md:579: Header not in TOC: Instruction for job testers
-Apache-Beam-Jobs.md:583: Header not in TOC: Deploy to backup server
-Apache-Beam-Jobs.md:592: Header not in TOC: Run the job on backup server through the local dev server
-Apache-Beam-Jobs.md:624: Header not in TOC: Example
-Apache-Beam-Jobs.md:651: Header not in TOC: Example
-Apache-Beam-Jobs.md:681: Header not in TOC: Example
 Apache-Beam-Jobs.md:699: Header not in TOC: Planning a job
 Apache-Beam-Jobs.md:707: Header not in TOC: Executing jobs
 Apache-Beam-Jobs.md:715: Header not in TOC: PR guidelines
 Apache-Beam-Jobs.md:718: Header not in TOC: Job testing workflow
-Backend-tests.md:219: Header not in TOC: Overall coverage
-Backend-tests.md:274: Header not in TOC: Associated test files
-Backend-tests.md:278: Header not in TOC: Per-file coverage
-Contributing-code-to-Oppia.md:117: Header not in TOC: Getting help
 Create a Good PR.md:3: TOC entry has no matching header: Table of contents
 Creating-Interactions.md:34: Header not in TOC: The directives folder
 Creating-Interactions.md:5: TOC entry has no matching header: The `directives` folder
 End-to-End-Tests.md:31: TOC entry has no matching header: Non-Angular pages
-Frontend-tests.md:271: Header not in TOC: Note: This function will only work if the tests are running in the fakeAsync() block.
-Frontend-tests.md:276: Header not in TOC: Note: This function will only work if the tests are running in the fakeAsync() block.
 GHC-Open-Source-Day-2019.md:100: Header not in TOC: Hard
 GHC-Open-Source-Day-2019.md:114: Header not in TOC: Project 1: Change the Style of Playthrough Buttons in Improvements Tab
 GHC-Open-Source-Day-2019.md:138: Header not in TOC: Project 2: Render Suggested Changes in Suggestion Improvement Cards
@@ -157,7 +145,6 @@ Google-Summer-of-Code-2021.md:391: Header not in TOC: Move custom JS\TS lint che
 Google-Summer-of-Code-2021.md:417: Header not in TOC: Implement schema validators for the handler params
 Google-Summer-of-Code-2021.md:470: Header not in TOC: Make backend code typed
 Google-Summer-of-Code-2021.md:498: Header not in TOC: Angular Migration
-Google-Summer-of-Code-2021.md:500: Header not in TOC: Note: This project can change a lot based on the progress of migration made till the community bonding period. We will try our best to make sure that the project doesn't change. That said, if such last-minute changes are troublesome for you, please consider applying to other projects.
 Google-Summer-of-Code-2021.md:530: Header not in TOC: Improve frontend type system
 Google-Summer-of-Code-2021.md:556: Header not in TOC: Write Frontend Tests
 Google-Summer-of-Code-2021.md:597: Header not in TOC: Generalised migration flow for all models using JsonProperty fields
@@ -168,10 +155,6 @@ Google-Summer-of-Code-2021.md:720: Header not in TOC: Integrating the Oppia blog
 Google-Summer-of-Code-2021.md:754: Header not in TOC: Redesigning and updating the learner dashboard
 Google-Summer-of-Code-2021.md:785: Header not in TOC: Customize difficulty for practice sessions
 Google-Summer-of-Code-2021.md:819: Header not in TOC: Contributor Dashboard Responsive UI
-Google-Summer-of-Code-2021.md:825: Header not in TOC: Contributor Dashboard Resources
-Google-Summer-of-Code-2021.md:832: Header not in TOC: Landing Page
-Google-Summer-of-Code-2021.md:841: Header not in TOC: Translate Text Tab
-Google-Summer-of-Code-2021.md:847: Header not in TOC: Submit Question Tab
 Google-Summer-of-Code-2021.md:879: Header not in TOC: Developer Options Menu
 Google-Summer-of-Code-2021.md:930: Header not in TOC: Static Analysis Checks + Improvements
 Google-Summer-of-Code-2021.md:975: Header not in TOC: End-to-End Testing Support
@@ -295,68 +278,14 @@ Google-Summer-of-Code-2026.md:944: Header not in TOC: 3.1. Improve acceptance te
 Guide-on-defining-types.md:388: Header not in TOC: Why Enable Strict Mode?
 Guide-on-defining-types.md:395: TOC entry differs from header (near match): header: 'Cases Encountered in Oppia Codebase:'  vs  TOC: 'Cases encountered in Codebase:'
 Guide-on-defining-types.md:399: Header not in TOC: [TS-1]:
-Guide-on-defining-types.md:401: Header not in TOC: [TS-1-1]
-Guide-on-defining-types.md:403: Header not in TOC: Violation:
-Guide-on-defining-types.md:417: Header not in TOC: Solution:
-Guide-on-defining-types.md:432: Header not in TOC: [TS-1-2]
-Guide-on-defining-types.md:433: Header not in TOC: Violation:
-Guide-on-defining-types.md:445: Header not in TOC: Solution:
 Guide-on-defining-types.md:455: Header not in TOC: [TS-2]:
-Guide-on-defining-types.md:457: Header not in TOC: [TS-2-1]:
-Guide-on-defining-types.md:458: Header not in TOC: Violation:
-Guide-on-defining-types.md:471: Header not in TOC: Solution:
-Guide-on-defining-types.md:482: Header not in TOC: [TS-2-2]:
-Guide-on-defining-types.md:483: Header not in TOC: Violation:
-Guide-on-defining-types.md:496: Header not in TOC: Solution:
 Guide-on-defining-types.md:511: Header not in TOC: [TS-3]:
-Guide-on-defining-types.md:517: Header not in TOC: [TS-3-1]:
-Guide-on-defining-types.md:518: Header not in TOC: Violation:
-Guide-on-defining-types.md:531: Header not in TOC: Solution:
-Guide-on-defining-types.md:547: Header not in TOC: [TS-3-2]:
-Guide-on-defining-types.md:549: Header not in TOC: Violation:
-Guide-on-defining-types.md:572: Header not in TOC: Solution:
 Guide-on-defining-types.md:594: Header not in TOC: [TS-4]:
-Guide-on-defining-types.md:596: Header not in TOC: [TS-4-1]:
-Guide-on-defining-types.md:597: Header not in TOC: Violation:
-Guide-on-defining-types.md:615: Header not in TOC: Solution:
-Guide-on-defining-types.md:637: Header not in TOC: [TS-4-2]:
-Guide-on-defining-types.md:638: Header not in TOC: Violation:
-Guide-on-defining-types.md:651: Header not in TOC: Solution:
 Guide-on-defining-types.md:671: Header not in TOC: [TS-5]:
-Guide-on-defining-types.md:674: Header not in TOC: [TS-5-1]
-Guide-on-defining-types.md:675: Header not in TOC: Violation:
-Guide-on-defining-types.md:684: Header not in TOC: Solution:
 Guide-on-defining-types.md:695: Header not in TOC: [TS-6]:
-Guide-on-defining-types.md:697: Header not in TOC: [TS-6-1]
-Guide-on-defining-types.md:698: Header not in TOC: Violation:
-Guide-on-defining-types.md:712: Header not in TOC: Solution:
 Guide-on-defining-types.md:728: Header not in TOC: [TS-7]:
-Guide-on-defining-types.md:730: Header not in TOC: [TS-7-1]
-Guide-on-defining-types.md:731: Header not in TOC: Violation:
-Guide-on-defining-types.md:746: Header not in TOC: Solution:
 Guide-on-defining-types.md:759: Header not in TOC: [TS-8]:
-Guide-on-defining-types.md:761: Header not in TOC: [TS-8-1]:
-Guide-on-defining-types.md:762: Header not in TOC: Violation:
-Guide-on-defining-types.md:782: Header not in TOC: Solution:
 Guide-on-defining-types.md:791: Header not in TOC: [TS-9]:
-Guide-on-defining-types.md:793: Header not in TOC: [TS-9-1]:
-Guide-on-defining-types.md:794: Header not in TOC: Violation:
-Guide-on-defining-types.md:810: Header not in TOC: Solution:
-How-to-access-Oppia-webpages.md:1220: Header not in TOC: **Beam Jobs Tab**
-How-to-access-Oppia-webpages.md:1236: Header not in TOC: **Features Tab**
-How-to-access-Oppia-webpages.md:1249: Header not in TOC: **Misc Tab**
-How-to-access-Oppia-webpages.md:180: Header not in TOC: Method A — Implicit Super Admin Email (Fast):
-How-to-access-Oppia-webpages.md:186: Header not in TOC: Method B — Grant Super Admin via Firebase emulator (Explicit):
-How-to-access-Oppia-webpages.md:251: Header not in TOC: **Activities Tab**
-How-to-access-Oppia-webpages.md:270: Header not in TOC: **Misc Tab**
-How-to-access-Oppia-webpages.md:290: Header not in TOC: **Platform Parameters Tab**
-How-to-access-Oppia-webpages.md:309: Header not in TOC: **Roles Tab**
-How-to-access-Oppia-webpages.md:614: Header not in TOC: **My Contributions Tab**
-How-to-access-Oppia-webpages.md:634: Header not in TOC: **⁠⁠Translate Text Tab**
-How-to-access-Oppia-webpages.md:821: Header not in TOC: Learners Progress Tab
-How-to-access-Oppia-webpages.md:829: Header not in TOC: Overview Tab
-How-to-access-Oppia-webpages.md:834: Header not in TOC: Preferences Tab
-How-to-access-Oppia-webpages.md:843: Header not in TOC: Syllabus Tab
 If-CI-checks-fail-on-your-PR.md:109: Broken MediaWiki link: link
 Installing-Oppia-(Windows;-Python-3).md:16: TOC entry has no matching header: Installation in VirtualBox on Windows 10
 Installing-Oppia-(Windows;-Python-3).md:18: TOC entry has no matching header: Install Ubuntu ISO
@@ -376,28 +305,16 @@ SLoP-2022.md:3: TOC entry has no matching header: Timeline
 SLoP-2022.md:4: TOC entry has no matching header: Instructions for students
 SLoP-2022.md:7: TOC entry has no matching header: Instructions for mentors
 Schemas.md:3: TOC entry has no matching header: Table of Contents
-Season-of-Docs-2019.md:107: Header not in TOC: Knowledge/Skills needed
 Season-of-Docs-2019.md:10: TOC entry has no matching header: Other useful information
 Season-of-Docs-2019.md:110: Header not in TOC: Guide for Oppia developers
-Season-of-Docs-2019.md:128: Header not in TOC: Knowledge/Skills needed
 Season-of-Docs-2019.md:12: TOC entry has no matching header: List of Mentors
 Season-of-Docs-2019.md:133: Header not in TOC: Descriptive “how it works” docs for the Oppia codebase
-Season-of-Docs-2019.md:137: Header not in TOC: Places in codebase to explain
-Season-of-Docs-2019.md:156: Header not in TOC: Knowledge/Skills needed
 Season-of-Docs-2019.md:171: Header not in TOC: List of Potential Mentors
-Season-of-Docs-2019.md:177: Header not in TOC: Communication
-Season-of-Docs-2019.md:179: Header not in TOC: Email
 Season-of-Docs-2019.md:2: TOC entry has no matching header: Getting started
 Season-of-Docs-2019.md:3: TOC entry has no matching header: FAQ
-Season-of-Docs-2019.md:41: Header not in TOC: Beginners’ guide to creating lessons and associated material on Oppia
-Season-of-Docs-2019.md:44: Header not in TOC: Guide for Oppia developers
-Season-of-Docs-2019.md:47: Header not in TOC: Descriptive “how it works” docs for the Oppia codebase
 Season-of-Docs-2019.md:4: TOC entry has no matching header: Starter projects
-Season-of-Docs-2019.md:57: Header not in TOC: Project Details
 Season-of-Docs-2019.md:5: TOC entry has no matching header: Season of Docs Proposal
-Season-of-Docs-2019.md:64: Header not in TOC: Other Commitments
 Season-of-Docs-2019.md:95: Header not in TOC: Beginners’ guide to creating lessons and associated material on Oppia
-Season-of-Docs-2019.md:97: Header not in TOC: List of guides to write
 Season-of-Docs-2019.md:9: TOC entry has no matching header: Project Ideas
 Season-of-Docs-2021.md:10: TOC entry has no matching header: How to apply?
 Season-of-Docs-2021.md:118: Header not in TOC: Guide for Oppia developers
@@ -405,8 +322,6 @@ Season-of-Docs-2021.md:11: TOC entry has no matching header: Project Ideas
 Season-of-Docs-2021.md:120: Header not in TOC: Problem statement
 Season-of-Docs-2021.md:125: Header not in TOC: Project’s scope
 Season-of-Docs-2021.md:12: TOC entry has no matching header: Other useful information
-Season-of-Docs-2021.md:154: Header not in TOC: Knowledge/Skills needed
-Season-of-Docs-2021.md:172: Header not in TOC: Email
 Season-of-Docs-2021.md:2: TOC entry has no matching header: Timeline
 Season-of-Docs-2021.md:3: TOC entry has no matching header: Getting started
 Season-of-Docs-2021.md:4: TOC entry has no matching header: FAQ
@@ -415,10 +330,6 @@ Season-of-Docs-2021.md:5: TOC entry has no matching header: Starter projects
 Season-of-Docs-2021.md:63: Header not in TOC: Helpful tips/guidelines for having a good contribution experience:
 Season-of-Docs-2021.md:6: TOC entry has no matching header: Season of Docs Proposal
 Season-of-Docs-2024.md:116: Header not in TOC: Develop tutorials to help contributors tackle issues in new domains
-Season-of-Docs-2024.md:118: Header not in TOC: Problem statement
-Season-of-Docs-2024.md:124: Header not in TOC: Project’s scope
-Season-of-Docs-2024.md:138: Header not in TOC: How would we measure success?
-Season-of-Docs-2024.md:144: Header not in TOC: Knowledge/Skills needed
 Season-of-Docs-2024.md:23: TOC entry differs from header (near match): header: 'The program timeline'  vs  TOC: 'Timeline'
 Season-of-Docs-2024.md:61: Header not in TOC: Address any issue on the Oppia wiki repository
 Season-of-Docs-2024.md:72: Header not in TOC: Document your process of installing Oppia and attempting a starter issue
@@ -432,25 +343,14 @@ Server-errors-and-solutions.md:67: Header not in TOC: Preventive action
 Server-errors-and-solutions.md:77: Header not in TOC: Preventive action
 Server-errors-and-solutions.md:85: Header not in TOC: Preventive action
 Server-errors-and-solutions.md:9: TOC entry has no matching header: Data related issue
-Tips-for-common-IDEs.md:60: Broken asset link: images.commonEditors/vscodeEslint.png
 Troubleshooting.md:381: Header not in TOC: OSError: [Errno 2] No such file or directory
 Troubleshooting.md:533: Header not in TOC: Error: alert_on_exit() -> Iterator[None]
 Troubleshooting.md:74: Header not in TOC: `[Errno 104] Connection reset by peer`
 Troubleshooting.md:8: Header not in TOC: General
 Tutorial-Learn-How-to-Write-and-Test-a-Non-Trivial-Beam-Job.md:104: Header not in TOC: Step 3.1:  Define the Job's Objective
 Tutorial-Learn-How-to-Write-and-Test-a-Non-Trivial-Beam-Job.md:120: Header not in TOC: Step 3.2: Draw the Directed Acyclic Graph (DAG)
-Tutorial-Learn-How-to-Write-and-Test-a-Non-Trivial-Beam-Job.md:136: Header not in TOC: Data Flow:
-Tutorial-Learn-How-to-Write-and-Test-a-Non-Trivial-Beam-Job.md:143: Header not in TOC: Batch I/O vs Incremental I/O
-Tutorial-Learn-How-to-Write-and-Test-a-Non-Trivial-Beam-Job.md:148: Header not in TOC: Beam's Batch Processing Model:
 Tutorial-Learn-How-to-Write-and-Test-a-Non-Trivial-Beam-Job.md:235: Header not in TOC: Planning Reports and Logs
-Tutorial-Learn-How-to-Write-and-Test-a-Non-Trivial-Beam-Job.md:239: Header not in TOC: What to Log and Report:
-Tutorial-Learn-How-to-Write-and-Test-a-Non-Trivial-Beam-Job.md:253: Header not in TOC: Cross-Consistency Checking
 Tutorial-Learn-How-to-Write-and-Test-a-Non-Trivial-Beam-Job.md:957: Header not in TOC: Additional Steps for Production Deployment
-Tutorial-Learn-How-to-Write-and-Test-a-Non-Trivial-Beam-Job.md:97: Header not in TOC: What is a DAG?
-Tutorial-Learn-how-to-Implement-UI-Improvements.md:265: Header not in TOC: *Trial 1*
-Tutorial-Learn-how-to-Implement-UI-Improvements.md:295: Header not in TOC: *Trial 2*
-Tutorial-Learn-how-to-Implement-UI-Improvements.md:390: Header not in TOC: *Trial 3*
-Tutorial-Learn-how-to-Implement-UI-Improvements.md:482: Header not in TOC: *Trial 4*
 Tutorial-Learn-how-to-debug-a-backend-bug.md:272: Header not in TOC: Fetching pinned lessons
 Tutorial-Learn-how-to-debug-a-backend-bug.md:2: TOC entry has no matching header: Introduction
 Tutorial-Learn-how-to-debug-a-backend-bug.md:368: Header not in TOC: Observations
@@ -460,31 +360,14 @@ Tutorial-Learn-how-to-debug-a-backend-bug.md:5: TOC entry has no matching header
 Tutorial-Learn-how-to-debug-a-backend-bug.md:661: Header not in TOC: We Value Your Feedback
 Tutorial-Learn-how-to-debug-a-backend-bug.md:88: Header not in TOC: Pinning/Unpinning lesson
 Tutorial-Learn-how-to-make-a-backend-change-that-has-an-impact-on-server-data.md:3: TOC entry has no matching header: Introduction
-Tutorial-Learn-how-to-make-a-backend-change-that-has-an-impact-on-server-data.md:437: Header not in TOC: Key Considerations for Designing an Audit Job
 Tutorial-Learn-how-to-make-a-backend-change-that-has-an-impact-on-server-data.md:4: TOC entry has no matching header: Scenario
 Tutorial-Learn-how-to-make-a-backend-change-that-has-an-impact-on-server-data.md:5: TOC entry has no matching header: Prerequisites
 Tutorial-Learn-how-to-make-a-backend-change-that-has-an-impact-on-server-data.md:63: TOC entry differs from header (near match): header: 'Section 1: Prevent New Data Violations - Identify Code Changes for Bio Length Limit'  vs  TOC: 'Section 1: Prevent New Data Violations'
 Tutorial-Learn-how-to-make-a-backend-change-that-has-an-impact-on-server-data.md:6: TOC entry has no matching header: Procedure
-Tutorial-Learn-how-to-write-a-TDD.md:180: Header not in TOC: *Research*
-Tutorial-Learn-how-to-write-a-TDD.md:204: Header not in TOC: *Documenting*
-Tutorial-Learn-how-to-write-a-TDD.md:268: Header not in TOC: *Research*
 Tutorial-Learn-how-to-write-a-TDD.md:331: Header not in TOC: HOW
-Tutorial-Learn-how-to-write-a-TDD.md:368: Header not in TOC: Decision 1: Storing Notes for an Exploration
-Tutorial-Learn-how-to-write-a-TDD.md:444: Header not in TOC: Decision 2: Handling Stale Notes
 Tutorial-Learn-how-to-write-a-TDD.md:667: Header not in TOC: Implementation Plan
 Tutorial-Learn-how-to-write-a-TDD.md:707: Header not in TOC: We Value Your Feedback
 Tutorial-Learn-how-to-write-a-TDD.md:79: Header not in TOC: WHAT
 Tutorial-Learn-to-Debug-an-Issue-Using-a-Debugging-Doc.md:2: TOC entry has no matching header: Table of Contents
-Tutorial-Learn-to-Figure-Out-the-Reproduction-Steps-for-a-Server-Error.md:138: Header not in TOC: Understanding the Stack Trace
-Tutorial-Learn-to-Figure-Out-the-Reproduction-Steps-for-a-Server-Error.md:349: Header not in TOC: Investigating the Source of the Problem
-Tutorial-Learn-to-Figure-Out-the-Reproduction-Steps-for-a-Server-Error.md:420: Header not in TOC: Verify the Return Type by Analyzing the Code
-Tutorial-Learn-to-Figure-Out-the-Reproduction-Steps-for-a-Server-Error.md:578: Header not in TOC: General Rule for Choosing an Verifying Option
-Tutorial-Learn-to-Figure-Out-the-Reproduction-Steps-for-a-Server-Error.md:675: Header not in TOC: Start with a Summary of the Error
-Tutorial-Learn-to-Figure-Out-the-Reproduction-Steps-for-a-Server-Error.md:683: Header not in TOC: Detail the Steps Taken to Reproduce the Error
-Tutorial-Learn-to-Figure-Out-the-Reproduction-Steps-for-a-Server-Error.md:695: Header not in TOC: Identify the Commit or PR Likely to Have Introduced the Error
-Tutorial-Learn-to-Figure-Out-the-Reproduction-Steps-for-a-Server-Error.md:703: Header not in TOC: Explain the Possible Root Causes
-Tutorial-Learn-to-Figure-Out-the-Reproduction-Steps-for-a-Server-Error.md:712: Header not in TOC: Suggest Next Steps
-Tutorial-Learn-to-Figure-Out-the-Reproduction-Steps-for-a-Server-Error.md:76: Header not in TOC: Setup
-Tutorial-Learn-to-Figure-Out-the-Reproduction-Steps-for-a-Server-Error.md:95: Header not in TOC: Debugging Process
 Tutorial-Learn-to-implement-a-new-full-stack-feature.md:46: Header not in TOC: Recommended Workflow for Developing Full-Stack Features
-Tutorial-Learn-to-implement-a-new-full-stack-feature.md:86: TOC entry differs from header (near match): header: "Key Considerations: Where to Track the User's First Visit?"  vs  TOC: 'Key Considerations'
+Tutorial-Learn-to-implement-a-new-full-stack-feature.md:9: TOC entry has no matching header: Key Considerations

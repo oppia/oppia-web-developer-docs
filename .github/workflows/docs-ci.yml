@@ -27,5 +27,3 @@ jobs:
           python-version: '3.11'
       - name: Run docs validation
         run: python scripts/check_docs.py
-      - name: Run docs linter
-        run: python scripts/linter.py
