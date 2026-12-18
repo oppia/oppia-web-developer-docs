@@ -115,11 +115,11 @@ If you’d like to see I18N in action, then change I18N keys in a different lang
 
 > [!IMPORTANT]
 > Practice 6:
-> Try changing the value for the key ` I18N_ABOUT_PAGE_HERO_SECTION_TITLE` in some other language file, say Hindi.
-> Change the value to anything, for instance `Getting Started in Hindi`.
+> Try changing the value for the key `I18N_ABOUT_PAGE_HERO_SECTION_TITLE` in some other language file, say Hindi.
+> Change the value to anything, for instance `My test heading in Hindi`.
 >
 > Now, navigate to the ‘/about’ page in your local server. Change the language of the website from English to 
-> Hindi.  Do you see the text `Getting Started in Hindi` ?
+> Hindi.  Do you see the text `My test heading in Hindi` ?
 
 ## Conclusion
 
