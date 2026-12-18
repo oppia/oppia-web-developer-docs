@@ -26,10 +26,10 @@ When your backend tests fail, look near the end of the log for output that looks
 
 ```text
 ======================================================================
-FAIL: test_failed_api_call_logs_the_exception (jobs.jobs_manager_test.RefreshStateOfBeamJobRunModelTests)
+FAIL: test_failed_api_call_logs_the_exception (core.jobs.jobs_manager_test.RefreshStateOfBeamJobRunModelTests)
 ----------------------------------------------------------------------
 Traceback (most recent call last):
-  File "/home/runner/work/oppia/oppia/jobs/jobs_manager_test.py", line 158, in test_failed_api_call_logs_the_exception
+  File "/home/runner/work/oppia/oppia/core/jobs/jobs_manager_test.py", line 158, in test_failed_api_call_logs_the_exception
     lambda: jobs_manager.refresh_state_of_beam_job_run_model(
   File "/home/runner/work/oppia/oppia/core/tests/test_utils.py", line 1306, in assertRaisesRegexp
     expected_exception, expected_regex, *args, **kwargs)
@@ -53,16 +53,16 @@ This is the part of the log that you should pay attention to. It tells you which
 You usually want to look at the full code of the failing test to better understand what could have gone wrong. Unittest, the Python testing framework we use, makes this really easy: the description of which test failed also tells us exactly where to find it. In the example above, we saw this line:
 
 ```text
-FAIL: test_failed_api_call_logs_the_exception (jobs.jobs_manager_test.RefreshStateOfBeamJobRunModelTests)
+FAIL: test_failed_api_call_logs_the_exception (core.jobs.jobs_manager_test.RefreshStateOfBeamJobRunModelTests)
 ```
 
 This means that the full dotted name of the failing test function is:
 
 ```text
-jobs.jobs_manager_test.RefreshStateOfBeamJobRunModelTests.test_failed_api_call_logs_the_exception
+core.jobs.jobs_manager_test.RefreshStateOfBeamJobRunModelTests.test_failed_api_call_logs_the_exception
 ```
 
-In Python, the first part of a dotted name describes a file path. In this case, the `jobs` at the start of the name refers to the `jobs/` folder at the root of the repository. Inside that folder is `jobs_manager_test.py`, which matches the `jobs_manager_test` part of the dotted name. (Notice that the `.py` extension of the file name disappeared.)
+In Python, the first part of a dotted name describes a file path. In this case, `core.jobs` refers to the `core/jobs/` folder at the root of the repository. Inside that folder is `jobs_manager_test.py`, which matches the `jobs_manager_test` part of the dotted name. (Notice that the `.py` extension of the file name disappeared.)
 
 Now that we've reached a file, the rest of the dotted name refers to Python attributes. The `jobs_manager_test.py` file defines the `RefreshStateOfBeamJobRunModelTests` class, which has a `test_failed_api_call_logs_the_exception` method. This is the method that defines our test!
 
@@ -74,21 +74,21 @@ To run a test in isolation, you can use the `--test_targets` option:
 
 Python:
 ```console
-python -m scripts.run_backend_tests --test_targets jobs.jobs_manager_test.RefreshStateOfBeamJobRunModelTests.test_failed_api_call_logs_the_exception
+python -m scripts.run_backend_tests --test_targets core.jobs.jobs_manager_test.RefreshStateOfBeamJobRunModelTests.test_failed_api_call_logs_the_exception
 ```
 
 If you wanted to run all the tests defined by the `RefreshStateOfBeamJobRunModelTests`, you could do that too. Just shorten the dotted name to end at the class:
 
 Python:
 ```console
-python -m scripts.run_backend_tests --test_targets jobs.jobs_manager_test.RefreshStateOfBeamJobRunModelTests
+python -m scripts.run_backend_tests --test_targets core.jobs.jobs_manager_test.RefreshStateOfBeamJobRunModelTests
 ```
 
 Note that if you want to run all the tests in a directory, you need to use `--test_path` instead like this:
 
 Python:
 ```console
-python -m scripts.run_backend_tests --test_path jobs
+python -m scripts.run_backend_tests --test_path core/jobs
 ```
 
 **Make sure that you can reproduce the problem you are trying to debug when you run the test in isolation!** While rare, it is possible for a test failure to have been caused by previous tests. In these cases, you may not be able to reproduce the problem when you only run the test that initially failed.
