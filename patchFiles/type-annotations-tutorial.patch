@@ -1,0 +1,17 @@
+diff --git a/core/tests/type_annotations_tutorial_example.py b/core/tests/type_annotations_tutorial_example.py
+new file mode 100644
+index 0000000..e69de29
+--- /dev/null
++++ b/core/tests/type_annotations_tutorial_example.py
+@@ -0,0 +1,10 @@
++def format_score(score: int) -> str:
++    return 'Score: ' + score
++
++
++def average(scores):
++    return sum(scores) / len(scores)
++
++
++print(format_score(95))
++print(average([70, 80]))
+
