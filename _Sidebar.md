@@ -113,6 +113,7 @@
     * [[Schemas|Schemas]]
   * Backend
     * [[Backend Type Annotations|Backend-Type-Annotations]]
+    * 👣 [[Tutorial - Learn how to write Python code with type hints and fix mypy errors|Tutorial-Learn-how-to-write-Python-code-with-type-hints]]
     * [[Writing state migrations | Writing-state-migrations]]
     * [[Calculating statistics|Calculating-statistics]]
     * [[Storage models|Storage-models]]
