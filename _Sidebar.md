@@ -66,6 +66,7 @@
     * [[Release schedule and other information|Release-schedule-and-other-information]]
     * [[Revert and Regression Policy|Revert-and-Regression-Policy]]
     * [[Privacy aware programming|Privacy-aware-programming]]
+    * [[Safe GitHub Actions practices|Safe-GitHub-Actions-practices]]
     * Code review:
       * [[Instructions for Reviewers|Instructions-for-Reviewers]]
       * [[Oppia's code owners and checks to be carried out by developers|Oppia's-code-owners-and-checks-to-be-carried-out-by-developers]]
