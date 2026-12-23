@@ -26,6 +26,7 @@ Simply visit this URL: https://github.com/pulls/assigned. It takes you to a list
      * User-facing bugs should be incorporated into unit/e2e tests.
      * User-facing confusions should be incorporated into manual tests / critical user journeys for functional capabilities. (Ping one of the QA team members on the PR thread).
      * Are there tests/docs which should be present, but aren't?
+     * For GitHub Actions changes, follow the [[workflow security review checklist|Safe-GitHub-Actions-practices#review-workflow-changes]].
      * If the change affects the UI, check out the branch and look at it in a browser. Does the UI look good and intuitive to the user?
      * Are there any files or folders which are renamed? If yes, make sure that all the documentation and instructions where the names of the file/folder is mentioned is changed too.
      * Are there changes to or additions of new models? If yes, verify that all the steps mentioned in [Creating and modifying storage models](https://github.com/oppia/oppia/wiki/) are included.
