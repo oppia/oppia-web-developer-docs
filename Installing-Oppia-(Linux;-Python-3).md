@@ -25,7 +25,7 @@ sudo apt-get update
 sudo apt-get install curl git unzip openjdk-11-jre
 ```
 
-Alternatively, if you are on Debian/Ubuntu, you can use the `install_prerequisites.sh` script to install these. From the oppia directory, run:
+Alternatively, if you are on Debian/Ubuntu, you can use the `install_prerequisites.sh` script to install these. The script is part of the Oppia repository, so first clone Oppia (see the [Clone Oppia](#clone-oppia) section below), then run this from the `oppia` directory:
 
 ```
 bash scripts/install_prerequisites.sh
@@ -83,7 +83,7 @@ bash scripts/install_prerequisites.sh
    For developers who are using SSH to push to their git repository, please change the SSH config at `~/.ssh/config` to ensure that the git pre-push hook doesn't time out at 5 minutes. In order to do this, add the following lines to `~/.ssh/config` ([Reference](https://stackoverflow.com/a/65818657)):
 
    ```console
-   Host*
+   Host *
       ServerAliveInterval 60
       ServerAliveCountMax 30
    ```
@@ -99,7 +99,7 @@ bash scripts/install_prerequisites.sh
 ## Setup a virtual environment
 
 For your virtual environment, we recommend you use [pyenv](https://github.com/pyenv/pyenv). Here are some instructions for doing so, but you can use another virtual environment tool if you wish:
-   > [NOTE!]
+   > [!NOTE]
    > The commands below can be executed in any directory, as they are not path-specific.
 1. **Make sure you install the Python build dependencies for your operating system. These are specified [here](https://github.com/pyenv/pyenv/wiki#suggested-build-environment). If you don't do this it might lead to problems further on.** The build dependencies for Ubuntu/Debian are
 
@@ -227,7 +227,7 @@ exec "$SHELL"
    python -m scripts.start
    ```
 
-   > [[!IMPORTANT]
+   > [!IMPORTANT]
    > If you are using **Windows**, you will need to run `python -m scripts.start --no_browser` instead. This is because Windows does not support the `xdg-open` command that the script uses to open a browser window.
 
    The first time you run this script, it will take a while -- about 5 - 10 minutes when we last tested it in Sep 2020, though this depends on your Internet connection. (It might also hang after "Checking if pip is installed on the local machine" due to the grpcio build being slow -- just give it some time, and it should finish.) Subsequent runs should be much faster. The `start.py` script downloads and installs the required dependencies (such as Google App Engine) if they are not already present, and sets up a development server for you to play with. The development server logs are then output to this terminal, so you will not be able to enter further commands in it until you disconnect the server.
@@ -332,7 +332,7 @@ exec "$SHELL"
     python -m scripts.start --save_datastore
     ```
 
-* The default Oppia installation comes with a set of [demo explorations](https://github.com/oppia/oppia/tree/master/data/explorations). On startup, none of these are loaded. To load them, log in to your server as an admin, then click your username in the top-right corner and choose 'Admin Page'. This will open the admin page, from which you can load the demo explorations.
+* The default Oppia installation comes with a set of [demo explorations](https://github.com/oppia/oppia/tree/develop/data/explorations). On startup, none of these are loaded. To load them, log in to your server as an admin, then click your username in the top-right corner and choose 'Admin Page'. This will open the admin page, from which you can load the demo explorations.
 
 ## Notes on installation on Arch Linux systems
 
