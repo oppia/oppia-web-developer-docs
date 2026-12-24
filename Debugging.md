@@ -12,7 +12,7 @@ Unless the bug you are trying to fix is trivial, we recommend creating a debuggi
 Here are some debugging guides for particular kinds of issues you might encounter or types of tests:
 
 * [[Finding which commit introduced a bug|How-to-find-the-commit-which-introduced-a-bug]]
-* [[Debugging end-to-end tests|Debug-end-to-end-tests]]
+* [[Debugging acceptance tests|Debug-acceptance-tests]]
 * [[Debugging backend tests|Debug-backend-tests]]
 * [[Debugging frontend tests|Debug-frontend-tests]]
 * [[Debugging lighthouse Tests|Lighthouse-Tests]]

@@ -124,7 +124,8 @@ Generating source maps is expensive, so by default we don't make them. However, 
 Python:
 ```console
 python -m scripts.start --source_maps
-python -m scripts.run_e2e_tests --prod_env --source_maps
+# Stop the server first to use production mode instead:
+python -m scripts.start --prod_env --source_maps
 ```
 
 With these flags, the `webpack.*.sourcemap.config.ts` configuration files are used to enable source mapping. For information about using source maps, see our [[guide to debugging frontend code|Debug-frontend-code]]
