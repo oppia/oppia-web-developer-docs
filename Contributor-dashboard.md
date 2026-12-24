@@ -95,11 +95,16 @@ Highlights:
 - [core/storage/opportunity/gae_models.py](https://github.com/oppia/oppia/blob/develop/core/storage/opportunity/gae_models.py): Storage models for opportunities.
 - [core/storage/suggestion/gae_models.py](https://github.com/oppia/oppia/blob/develop/core/storage/suggestion/gae_models.py): Storage models for suggestions.
 
-### E2E Tests
-- [core/tests/webdriverio_desktop/contributorDashboard.js](https://github.com/oppia/oppia/blob/develop/core/tests/webdriverio_desktop/contributorDashboard.js): E2E tests for contributor dashboard CUJs.
-- [core/tests/webdriverio_utils/ContributorDashboardAdminPage.js](https://github.com/oppia/oppia/blob/develop/core/tests/webdriverio_utils/ContributorDashboardAdminPage.js): Utilities for navigating/asserting on the admin page.
-- [core/tests/webdriverio_utils/ContributorDashboardPage.js](https://github.com/oppia/oppia/blob/develop/core/tests/webdriverio_utils/ContributorDashboardPage.js): Utilities for navigating/asserting on the contributor dashboard page.
-- [core/tests/webdriverio_utils/ContributorDashboardTranslateTextTab.js](https://github.com/oppia/oppia/blob/develop/core/tests/webdriverio_utils/ContributorDashboardTranslateTextTab.js): Utilities for navigating/asserting on the "Translate Text" tab.
+### Acceptance tests
+
+See the contributor dashboard suites in
+[acceptance.json](https://github.com/oppia/oppia/blob/develop/core/tests/ci-test-suite-configs/acceptance.json),
+including `contributor-dashboard-admin/manage-auto-translation-configuration`.
+The corresponding
+[spec](https://github.com/oppia/oppia/blob/develop/core/tests/puppeteer-acceptance-tests/specs/contributor-dashboard-admin/manage-auto-translation-configuration.spec.ts)
+and [user utilities](https://github.com/oppia/oppia/tree/develop/core/tests/puppeteer-acceptance-tests/utilities/user)
+show the current Puppeteer conventions. See [[Acceptance Tests|Acceptance-Tests]]
+for framework selection and running tests.
 
 ## Sample coding exercise
 To familiarize ourselves with the codebase, let's go through an exercise to show custom description text for the translation opportunity subheading:

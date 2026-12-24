@@ -63,7 +63,8 @@ However, here you are seeing the code that has been altered by the build process
 Python:
 ```console
 python -m scripts.start --source_maps
-python -m scripts.run_e2e_tests --prod_env --source_maps
+# Stop the server first to use production mode instead:
+python -m scripts.start --prod_env --source_maps
 ```
 
 When generated, source maps will automatically be available through the Chrome debugger:

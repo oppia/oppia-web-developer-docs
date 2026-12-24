@@ -128,19 +128,7 @@ If you need to change the default binary for the `java` command, use `sudo updat
 
 ### Frontend Tests Stuck
 
-If you're unable to run frontend tests while pushing your changes due to the script getting stuck, please go to "node_modules" directory (located at the same level as that of the root directory) and delete the "webdriverio" directory present inside that folder.
-
-### Selenium Server Not Killed by Ctrl-C
-
-If the selenium server is not killed on pressing Ctrl-C and you get an error something like this:
-
-```
-  LocalError: Either another browserstack local client is running on your machine or some server is
-  listening on port 45691
-```
-
-You can kill the process manually by `sudo lsof -t -i:45691` or `sudo kill $(sudo lsof -t -i:45691)`.
-These commands can be used anywhere to kill a running process on any port by using the appropriate port number.
+If frontend tests hang, inspect the test output and follow the [[frontend debugging guide|Debug-frontend-tests]].
 
 ### 403 Error
 
@@ -236,7 +224,7 @@ Change the DNS address to 8.8.8.8 or change your network/WiFi.
 
 ### `./portserver.socket is not listed in the .github/CODEOWNERS file`
 
-Just delete the `./portserver.socket` file. It's generated automatically by the end-to-end tests and is supposed to be cleaned up automatically. However, if your tests don't exit cleanly, the file can get left behind, which causes lint failures. The file is just a socket for communication between processes, so it's safe to delete once the tests exit.
+Just delete the `./portserver.socket` file. It's generated automatically by the test port server and is supposed to be cleaned up automatically. However, if your tests don't exit cleanly, the file can get left behind, which causes lint failures. The file is just a socket for communication between processes, so it's safe to delete once the tests exit.
 
 ### Push fails due to connection timeout
 

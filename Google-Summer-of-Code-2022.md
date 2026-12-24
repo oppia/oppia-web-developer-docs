@@ -1,3 +1,5 @@
+> **Historical project archive:** References to WebdriverIO describe past work. For current testing instructions, see [[Acceptance Tests|Acceptance-Tests]].
+
 ## Table of Contents
 
 - [Getting started](#getting-started)

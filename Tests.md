@@ -2,7 +2,7 @@ Oppia has tests! These tests help ensure that our code is always correct. Here a
 
 * [[Backend tests|Backend-tests]]
 * [[Frontend tests|Frontend-tests]]
-* [[End-to-end tests|End-to-End-Tests]]
+* [[Acceptance tests|Acceptance-Tests]]
 * [[TypeScript tests|TypeScript-tests]]
 * [[Lighthouse Tests|Lighthouse-Tests]]
 
