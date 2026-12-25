@@ -68,7 +68,7 @@ You can install WSL2 by following the steps [here](https://docs.microsoft.com/en
 
 ## Step 3: Install the Ubuntu app from the Microsoft Store
 
-Install Ubuntu 18.04 LTS from the Microsoft Store.
+Install Ubuntu 22.04 LTS or 24.04 LTS. You can install it from the Microsoft Store, or by running `wsl --install -d Ubuntu-22.04` (or `wsl --install -d Ubuntu-24.04`) in PowerShell. To see which versions are available on your machine, run `wsl --list --online`.
 
 Once it is installed, run the app from the startup menu. After initializing your environment, it will ask you to create a user. Provide a username and password.
 
@@ -77,7 +77,7 @@ Once it is installed, run the app from the startup menu. After initializing your
 |-|-|
 |![Screenshot 2020-09-18 at 11 57 22 PM](https://user-images.githubusercontent.com/23002114/93634596-7e14cd00-fa0e-11ea-8a07-0b4b65499225.png)|![Screenshot 2020-09-18 at 11 57 35 PM](https://user-images.githubusercontent.com/23002114/93634597-7fde9080-fa0e-11ea-8ba1-0c29be080fd7.png)|
 
-**Note: You can go for Ubuntu 20.04 or "Ubuntu" as well but it comes as a barebones config. It means that you will have to install all the libs yourself, i.e., gcc, make, etc. to run Oppia. If you are familiar with these processes then you can use these as well.**
+**Note: Ubuntu 18.04 and 20.04 may no longer be available in WSL, so we recommend 22.04 or 24.04. After installing Ubuntu, follow the [[Linux installation guide|Installing-Oppia-(Linux;-Python-3)]] in the next step, which covers everything you need to install for Oppia. If you run into problems, see the [[Troubleshooting page|Troubleshooting]].**
 
 ## Step 4: Clone your fork and setup
 
