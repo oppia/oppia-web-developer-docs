@@ -295,7 +295,7 @@ Note that the output above will look somewhat different for you since it's speci
 If the push still keeps failing due to a connection timeout, add the following lines to `~/.ssh/config` ([Reference](https://stackoverflow.com/a/65818657)):
 
   ```console
-  Host*
+  Host *
     ServerAliveInterval 60
     ServerAliveCountMax 30
   ```
