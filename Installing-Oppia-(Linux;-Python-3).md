@@ -153,16 +153,16 @@ exec "$SHELL"
    sudo apt install direnv
    ```
 
-6. Setup direnv into your shell.
-   If you are using bash:
+6. Set up `direnv` in your shell by adding the hook to your shell configuration file, then restart your terminal (or run `source ~/.bashrc` / `source ~/.zshrc`).
+   If you are using `bash`, append the hook to `~/.bashrc`:
 
    ```bash
-   eval "$(direnv hook bash)" >> ~/.bashrc
+   echo 'eval "$(direnv hook bash)"' >> ~/.bashrc
    ```
-   If you are using zsh:
+   If you are using `zsh`, append the hook to `~/.zshrc`:
 
    ```bash
-   eval "$(direnv hook zsh)" >> ~/.zshrc
+   echo 'eval "$(direnv hook zsh)"' >> ~/.zshrc
    ```
    > [!WARNING]
    > Be careful with using graphical editors like Notepad in Windows. These can add carriage returns (`\r`) that confuse our Linux-based development tools. Instead, we recommend using editors designed for programming or command-line text editors.
