@@ -31,7 +31,7 @@
 
 **Note:** If you just want to create and share explorations, you may be able to use the hosted server at https://www.oppia.org (in which case you don't need to install anything).
 
-**Note:** These instructions have been tested on Windows 10 and Windows 11. If you are using a different version of Windows, some steps may vary.
+**Note:** These instructions have been tested on Windows 10 and Windows 11. If you are using a different version of Windows, we strongly recommend using Linux or macOS instead.
 
 *For information on issues that may occasionally arise with the installation process, please see the [Troubleshooting](https://github.com/oppia/oppia/wiki/Troubleshooting) page.*
 
