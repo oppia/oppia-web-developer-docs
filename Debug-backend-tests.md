@@ -105,15 +105,42 @@ For more information about the backend code coverage kindly refer [here](https:/
 
 ## Increase verbosity
 
-The backend runner can display test output with `--verbose`. From the Oppia
-root, use a test module that exists in your checkout, for example
+To see the output from a passing test, run the same target with `--verbose`.
+For example, from the Oppia root, use a test in
+`scripts/run_backend_tests_test.py`.
+
+Without `--verbose`, the runner normally shows the summary and suppresses
+the passing test's log.
 
 ```console
-python -m scripts.run_backend_tests --test_targets=scripts.run_backend_tests_test --verbose
+python -m scripts.run_backend_tests --test_targets=scripts.run_backend_tests_test.RunBackendTestsTests.test_run_shell_command_successfully
 ```
 
-Without verbose output, passing tests may suppress their console output.
-For failures, look for the traceback and the first error in the test output.
+An abbreviated example of the output follows. Counts and timings vary.
+
+```text
+| SUMMARY OF TESTS |
+SUCCESS   scripts.run_backend_tests_test.RunBackendTestsTests.test_run_shell_command_successfully: 1 tests (...)
+```
+
+With `--verbose`, the runner also prints the test log. For example, add a
+temporary `print('DEBUG: reached the test')` at the start of the test to see
+where it appears, then remove it.
+
+```console
+python -m scripts.run_backend_tests --test_targets=scripts.run_backend_tests_test.RunBackendTestsTests.test_run_shell_command_successfully --verbose
+```
+
+```text
+LOG scripts.run_backend_tests_test.RunBackendTestsTests.test_run_shell_command_successfully:
+DEBUG: reached the test
+...
+| SUMMARY OF TESTS |
+SUCCESS   scripts.run_backend_tests_test.RunBackendTestsTests.test_run_shell_command_successfully: 1 tests (...)
+```
+
+These are illustrative excerpts. For failures, inspect the traceback and the
+first error in the test output.
 
 ## Use the Python debugger
 

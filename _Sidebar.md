@@ -40,7 +40,7 @@
     * [[If CI checks fail on your PR|If-CI-checks-fail-on-your-PR]]
       * [[Debugging backend tests|Debug-backend-tests]]
       * [[Debugging frontend tests|Debug-frontend-tests]]
-      * [[Debugging acceptance tests|Debug-acceptance-tests]]
+      * [[Debugging acceptance tests|Acceptance-Tests#2-diagnosis]]
       * [[Debugging custom ESLint check tests|Debug-custom-ESLint-check-tests]]
       * [[Debugging custom Pylint check tests|Debug-custom-Pylint-check-tests]]
     * [[Debugging datastore locally|Debugging-datastore-locally]]
@@ -93,8 +93,7 @@
       * [[Lint Checks|Lint-Checks]]
         * [[Custom Pylint checks|Custom-Pylint-checks]]
         * [[Custom ESLint checks|Custom-ESLint-checks]]
-      * Debug CI flakes
-        * 👣 [[Tutorial - Investigating an acceptance-test flake|Tutorial-Learn-How-to-Fix-a-CI-Flake-waitFor-Statements]]
+      * [[Debug CI flakes|Acceptance-Tests#fixing-flakes-in-acceptance-tests]]
       * [[Wiki infrastructure|Wiki]]
         * [[Wiki style guide|Wiki-style-guide]]
 

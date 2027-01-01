@@ -1,5 +1,3 @@
-# End-to-end tests
-
 The legacy WebdriverIO test infrastructure was removed in
 [PR #27149](https://github.com/oppia/oppia/pull/27149). For end-to-end coverage,
 follow the [[Acceptance Tests guide|Acceptance-Tests]].

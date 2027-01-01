@@ -1,5 +1,4 @@
-# Debugging end-to-end tests
-
-The legacy WebdriverIO runner was removed in
-[PR #27149](https://github.com/oppia/oppia/pull/27149). For current instructions,
-see [[Debugging acceptance tests|Debug-acceptance-tests]].
+For current debugging instructions, see the
+[[Acceptance Tests guide|Acceptance-Tests]], especially
+[[Diagnosis|Acceptance-Tests#2-diagnosis]] and
+[[Fixing Flakes in Acceptance Tests|Acceptance-Tests#fixing-flakes-in-acceptance-tests]].

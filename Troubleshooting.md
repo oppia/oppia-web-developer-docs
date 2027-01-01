@@ -16,7 +16,6 @@ Here are some general troubleshooting tips for Oppia. The platform specific tips
 - [`No module named builtins`](#no-module-named-builtins)
 - [No Java](#no-java)
 - [Frontend Tests Stuck](#frontend-tests-stuck)
-- [Selenium Server Not Killed by Ctrl-C](#selenium-server-not-killed-by-ctrl-c)
 - [403 Error](#403-error)
 - [MERGE\_MSG Newer than Swap File](#merge_msg-newer-than-swap-file)
 - [Warnings from `start.py`](#warnings-from-startpy)

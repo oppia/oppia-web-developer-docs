@@ -57,9 +57,9 @@ The code for defining each rich text component is housed in [`extensions/rich_te
 
 * `{{rich text component name}}.png` is an icon representing the component, used in the RTE toolbar button.
 
-* Add relevant user-facing coverage using the [[Acceptance Tests guide|Acceptance-Tests]] and the existing rich text interaction utilities.
-
 To add a new rich text component, create a new folder under `extensions/rich_text_components`. The folder name should match the name of your new component, and the folder should contain each of the files described above.
+
+For user-facing coverage, add or update an appropriate spec using the [[Acceptance Tests guide|Acceptance-Tests]].
 
 ### Component registration in `rich_text_components_definitions.ts`
 
