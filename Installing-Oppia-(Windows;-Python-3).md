@@ -11,7 +11,7 @@
   * [Step 7: Start the RDP server](#step-7-start-the-rdp-server)
   * [Step 8: Connect to the server using the Windows RDP client](#step-8-connect-to-the-server-using-the-windows-rdp-client)
   * [Step 9: Run Oppia locally](#step-9-run-oppia-locally)
-  * [How to run the E2E tests?](#how-to-run-the-e2e-tests)
+  * [How to run acceptance tests?](#how-to-run-acceptance-tests)
   * [Miscellaneous](#miscellaneous)
 * [Installation in VirtualBox on Windows 10](#installation-in-virtualbox-on-windows-10)
   * [Set up Ubuntu VM in VirtualBox](#set-up-ubuntu-vm-in-virtualbox)
@@ -87,7 +87,7 @@ If you are facing problems with pushing the code to your fork check this link: [
 
 ## Step 5: Download and install google-chrome (in the Ubuntu Environment)
 
-_Even if you have Chrome installed on your Windows system, you still need to do this to run E2E tests and unit tests._
+_Even if you have Chrome installed on your Windows system, install Chrome in the Ubuntu environment to run browser-based tests there._
 
 Run the following commands to download latest chrome:
 
@@ -166,11 +166,14 @@ You will be asked about the setup for the panel. Just click on default config.
 To run the Oppia application locally, run `python -m scripts.start --no_browser` in the Ubuntu environment.
 Navigate to any browser and access Oppia at http://localhost:8181.
 
-## How to run the E2E tests?
+## How to run acceptance tests?
 
-Open the terminal (in the ubuntu-desktop env/ the RDP client) and run `google-chrome`. Then open a new terminal tab and run your e2e tests 🙂. To check you can run `python -m scripts.run_e2e_tests --suite="users"`.
-
-**Note: You only need to use the RDP client to run e2e tests. You don't have to start the X server for developing and pushing code.**
+From the Ubuntu environment, follow the [[Acceptance Tests guide|Acceptance-Tests]].
+Find a suite in
+[acceptance.json](https://github.com/oppia/oppia/blob/develop/core/tests/ci-test-suite-configs/acceptance.json)
+and run it from the Oppia root with
+`python -m scripts.run_acceptance_tests --suite="<suite-name>"`.
+To run without a visible browser, add `--headless` to the command.
 
 ## Miscellaneous
 
@@ -183,7 +186,7 @@ Open the terminal (in the ubuntu-desktop env/ the RDP client) and run `google-ch
 
 # Installation in VirtualBox on Windows 10
 
-_Last tested by **@aks681** on Windows 10 in July of 2020. E2e, frontend and backend tests worked at that point._
+_Last tested by **@aks681** on Windows 10 in July of 2020. Frontend and backend tests worked at that point._
 
 _For this method, a machine with at least 8 GB RAM (preferably 16 GB) and at least a dual-core processor (preferably quad-core) is recommended._
 
@@ -235,7 +238,7 @@ Once, this is done, whenever you run the dev server in the VM, you can go to you
 
 **THESE INSTRUCTIONS ARE CURRENTLY NOT WORKING, IF YOU HAVE EXPERIENCE WITH DOCKER WE ARE LOOKING FOR SOMEONE THAT CAN HELP US CREATE A DOCKER FOR OPPIA**
 
-_These notes were kindly contributed by **@ezl-13** on 13 Aug 2019. **Note, though, that this installation method has problems**: getting the frontend (Karma) tests running may not work in a foolproof way, and we haven't figured out how to get the e2e tests running yet._
+_These notes were kindly contributed by **@ezl-13** on 13 Aug 2019. **Note, though, that this installation method has problems**: getting the frontend (Karma) tests running may not work in a foolproof way, and acceptance-test support for this setup has not been verified._
 
 Docker allows for an easy installation of Oppia for Windows users and a more reliable testing environment for running test scripts. The following instructions describe how to install Oppia using Docker. (If you need help with troubleshooting, please see [this section](https://github.com/oppia/oppia/wiki/Installing-Oppia-(Windows;-Python-3)#troubleshooting).)
 

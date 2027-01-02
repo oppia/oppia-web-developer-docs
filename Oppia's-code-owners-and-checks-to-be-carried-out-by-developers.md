@@ -99,7 +99,7 @@ The following is a list of the code-owners and the checks the code-owner looks f
     *   The domain and controller levels are kept in a similar structure.
     *   The new changes add relevant unit tests.
     *   Migration structure is kept intact.
-    *   The UI of the different tabs are kept intact and new changes adds relevent e2e tests.
+    *   The UI of the different tabs are kept intact and new changes add relevant acceptance tests.
    </td>
   </tr>
   <tr>
@@ -435,7 +435,7 @@ The buttons on the various navigation bars should ideally not change, changes to
   <tr>
    <td>/core/tests/
    </td>
-   <td>For e2e tests:
+   <td>For acceptance tests:
 <ul>
 
 <li>Make sure they run optimally. Any common setup needs to be written in BeforeAll blocks.
@@ -453,21 +453,9 @@ The buttons on the various navigation bars should ideally not change, changes to
 </ul>
 
 <p>
-For webdriverio_utils:
-<ul>
+Follow the framework-specific conventions in the <a href="https://github.com/oppia/oppia/wiki/Acceptance-Tests">Acceptance Tests guide</a>.
+</p>
 
-<li>Make sure style guidelines and naming guidelines are followed.
-
-<li>All webdriverio classes must start with e2e-test-.
-
-</ul>
-
-<p>
-For webdriverio_mobile, the tests should run successfully on Browserstack.
-
-<p>
-
-Also make sure your PR meets all the points in the [codeowners checklist on the wiki](https://github.com/oppia/oppia/wiki/End-to-End-Tests#codeowner-checks).
 </li>
 </ul>
 </li>

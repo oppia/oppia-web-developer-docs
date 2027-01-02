@@ -105,98 +105,42 @@ For more information about the backend code coverage kindly refer [here](https:/
 
 ## Increase verbosity
 
-Normally, we suppress any console output from passing tests, so even if you add print statements for debugging, you'll only see a success message:
+To see the output from a passing test, run the same target with `--verbose`.
+For example, from the Oppia root, use a test in
+`scripts/run_backend_tests_test.py`.
 
-```text
-[datastore] Sep 19, 2021 3:30:21 PM io.gapi.emulators.grpc.GrpcServer$3 operationComplete
-[datastore] INFO: Adding handler(s) to newly registered Channel.
-[datastore] Sep 19, 2021 3:30:21 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
-[datastore] INFO: Detected HTTP/2 connection.
-19:30:23 FINISHED scripts.run_e2e_tests_test.RunE2ETestsTests.test_is_oppia_server_already_running_when_ports_closed: 22.1 secs
-Stopping Redis Server(name="sh", pid=37086)...
-Stopping Cloud Datastore Emulator(name="sh", pid=37069)...
+Without `--verbose`, the runner normally shows the summary and suppresses
+the passing test's log.
 
-+------------------+
-| SUMMARY OF TESTS |
-+------------------+
-
-SUCCESS   scripts.run_e2e_tests_test.RunE2ETestsTests.test_is_oppia_server_already_running_when_ports_closed: 1 tests (1.2 secs)
-
-Ran 1 test in 1 test class.
-All tests passed.
+```console
+python -m scripts.run_backend_tests --test_targets=scripts.run_backend_tests_test.RunBackendTestsTests.test_run_shell_command_successfully
 ```
 
-However if you pass the `--verbose` flag when running the backend tests, you'll see console output. For example, here we added a `print('HELLO THERE')` statement to the test:
+An abbreviated example of the output follows. Counts and timings vary.
 
 ```text
-[datastore] Sep 19, 2021 3:32:28 PM io.gapi.emulators.grpc.GrpcServer$3 operationComplete
-[datastore] INFO: Adding handler(s) to newly registered Channel.
-[datastore] Sep 19, 2021 3:32:28 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
-[datastore] INFO: Detected HTTP/2 connection.
-19:32:30 LOG scripts.run_e2e_tests_test.RunE2ETestsTests.test_is_oppia_server_already_running_when_ports_closed:
-HELLO THERE
-test_is_oppia_server_already_running_when_ports_closed (scripts.run_e2e_tests_test.RunE2ETestsTests) ... ok
-
-----------------------------------------------------------------------
-Ran 1 test in 1.455s
-
-OK
-----------------------------------------
-19:32:30 FINISHED scripts.run_e2e_tests_test.RunE2ETestsTests.test_is_oppia_server_already_running_when_ports_closed: 26.3 secs
-Stopping Redis Server(name="sh", pid=37294)...
-Stopping Cloud Datastore Emulator(name="sh", pid=37277)...
-
-+------------------+
 | SUMMARY OF TESTS |
-+------------------+
-
-SUCCESS   scripts.run_e2e_tests_test.RunE2ETestsTests.test_is_oppia_server_already_running_when_ports_closed: 1 tests (1.5 secs)
-
-Ran 1 test in 1 test class.
-All tests passed.
+SUCCESS   scripts.run_backend_tests_test.RunBackendTestsTests.test_run_shell_command_successfully: 1 tests (...)
 ```
 
-If a test fails, you'll always see its console output:
+With `--verbose`, the runner also prints the test log. For example, add a
+temporary `print('DEBUG: reached the test')` at the start of the test to see
+where it appears, then remove it.
+
+```console
+python -m scripts.run_backend_tests --test_targets=scripts.run_backend_tests_test.RunBackendTestsTests.test_run_shell_command_successfully --verbose
+```
 
 ```text
-[datastore] Sep 19, 2021 3:34:41 PM io.gapi.emulators.grpc.GrpcServer$3 operationComplete
-[datastore] INFO: Adding handler(s) to newly registered Channel.
-[datastore] Sep 19, 2021 3:34:41 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
-[datastore] INFO: Detected HTTP/2 connection.
-19:34:42 ERROR scripts.run_e2e_tests_test.RunE2ETestsTests.test_is_oppia_server_already_running_when_ports_closed: 21.1 secs
-Error 1
-HELLO THERE
-test_is_oppia_server_already_running_when_ports_closed (scripts.run_e2e_tests_test.RunE2ETestsTests) ... FAIL
-
-======================================================================
-FAIL: test_is_oppia_server_already_running_when_ports_closed (scripts.run_e2e_tests_test.RunE2ETestsTests)
-----------------------------------------------------------------------
-Traceback (most recent call last):
-  File "/oppia/scripts/run_e2e_tests_test.py", line 70, in test_is_oppia_server_already_running_when_ports_closed
-    raise AssertionError('hi')
-AssertionError: hi
-
-----------------------------------------------------------------------
-Ran 1 test in 1.078s
-
-FAILED (failures=1)
-Traceback (most recent call last):
-  File "/oppia/core/tests/gae_suite.py", line 126, in <module>
-    main()
-  File "/oppia/core/tests/gae_suite.py", line 122, in main
-    result.testsRun, len(result.errors), len(result.failures)))
-Exception: Test suite failed: 1 tests run, 0 errors, 1 failures.
-
-Stopping Redis Server(name="sh", pid=38032)...
-Stopping Cloud Datastore Emulator(name="sh", pid=38015)...
-
-+------------------+
-| SUMMARY OF TESTS |
-+------------------+
+LOG scripts.run_backend_tests_test.RunBackendTestsTests.test_run_shell_command_successfully:
+DEBUG: reached the test
 ...
+| SUMMARY OF TESTS |
+SUCCESS   scripts.run_backend_tests_test.RunBackendTestsTests.test_run_shell_command_successfully: 1 tests (...)
 ```
 
-Notice that the `HELLO THERE` output appears above the summary of tests.
+These are illustrative excerpts. For failures, inspect the traceback and the
+first error in the test output.
 
 ## Use the Python debugger
 

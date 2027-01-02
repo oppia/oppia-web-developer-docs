@@ -1,3 +1,5 @@
+> **Historical project archive:** References to WebdriverIO describe past work. For current testing instructions, see [[Acceptance Tests|Acceptance-Tests]].
+
 **Important**: _We are making some changes to how we run GSoC for 2025. Please read this page carefully, since some things have changed from previous years._
 
 ## Table of Contents
