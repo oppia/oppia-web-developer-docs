@@ -453,7 +453,7 @@ The buttons on the various navigation bars should ideally not change, changes to
 </ul>
 
 <p>
-Follow the framework-specific conventions in the [[Acceptance Tests guide|Acceptance-Tests]].
+Follow the framework-specific conventions in the <a href="https://github.com/oppia/oppia/wiki/Acceptance-Tests">Acceptance Tests guide</a>.
 </p>
 
 </li>

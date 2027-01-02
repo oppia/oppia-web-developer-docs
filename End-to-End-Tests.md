@@ -13,7 +13,7 @@ python -m scripts.run_acceptance_tests --suite="<suite-name>"
 ```
 
 The runner selects Puppeteer or Playwright using the suite's `framework` field.
-See [Fixing flakes in acceptance tests](https://github.com/oppia/oppia/wiki/Acceptance-Tests#fixing-flakes-in-acceptance-tests)
+See [[Fixing flakes in acceptance tests|Acceptance-Tests#fixing-flakes-in-acceptance-tests]]
 for investigation guidance.
 
 ## Codeowner checks
